@@ -1,11 +1,10 @@
-<<<<<<< HEAD
-# DocuAsk: Document-Grounded Q&A Chatbot (Powered by Google Gemini API)
+DocuAsk: Document-Grounded Q&A Chatbot (Powered by Google Gemini API)
 
 A production-grade, document-grounded Question & Answering chatbot application built with **Django REST Framework** (Python) and **React.js**, strictly following the **DocuAsk Software Requirements Specification (SRS)** and pre-loaded with the **ECR College Institutional Policy Manual (28 Pages)**.
 
 ---
 
-## 🌟 Key Features & SRS Compliance
+## Key Features & SRS Compliance
 
 1. **Strict Document Grounding (SRS Section 5)**:
    - Uses the official **DocuAsk Grounding System Prompt** and Prompt Template.
@@ -30,7 +29,7 @@ A production-grade, document-grounded Question & Answering chatbot application b
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Prerequisites
 - Python 3.10+
@@ -79,11 +78,11 @@ Visit `http://localhost:5173` in your browser.
 
 ---
 
-## 🧪 Automated Test Suite (SRS Section 10 Verification)
+##  Automated Test Suite (SRS Section 10 Verification)
 
 Run the Django automated verification tests matching SRS test cases (TC-01 through TC-13):
 =======
-# 📚 DocuAsk – AI-Powered Document-Grounded Q&A Chatbot
+#  DocuAsk – AI-Powered Document-Grounded Q&A Chatbot
 
 **Ask questions. Get answers directly from your documents.**
 
@@ -95,33 +94,33 @@ The application uses a Retrieval-Augmented Generation (RAG) pipeline to retrieve
 
 ---
 
-## ✨ Features
+##  Features
 
-### 🤖 AI-Powered Question Answering
+###  AI-Powered Question Answering
 - Powered by Google Gemini API.
 - Ask natural-language questions about uploaded documents.
 - Generate context-aware answers based on retrieved document passages.
 - Strict document-grounding rules to reduce unsupported answers.
 
-### 📄 Multi-Format Document Upload
+###  Multi-Format Document Upload
 - Supports PDF, DOCX, TXT, and Markdown files.
 - Upload up to 5 documents per session.
 - Maximum supported file size: 20 MB.
 - Automatic document extraction, processing, and indexing.
 
-### 🔍 Retrieval-Augmented Generation (RAG)
+###  Retrieval-Augmented Generation (RAG)
 - Retrieves relevant passages from uploaded documents.
 - Uses approximately 400-word chunks with 50-word overlap.
 - Preserves document names and page information.
 - Generates answers using retrieved contextual information.
 
-### 📌 Source Citations
+###  Source Citations
 - Page-level document citations.
 - Citation format: `[Document, p. X]`.
 - Clickable citation chips.
 - Source-text inspection for verifying answers.
 
-### 🛡️ Grounded AI Responses
+###  Grounded AI Responses
 DocuAsk follows strict document-grounding rules.
 
 When the requested information cannot be found in the uploaded documents, the application returns:
@@ -135,7 +134,7 @@ It also tracks refusal reason codes:
 - `MODEL_DECLINED`
 - `OUT_OF_SCOPE`
 
-### 💻 Modern User Interface
+###  Modern User Interface
 - Two-panel chat interface.
 - Drag-and-drop document upload.
 - Real-time document processing status.
@@ -148,7 +147,7 @@ It also tracks refusal reason codes:
 - User feedback and ratings.
 - Admin configuration and analytics interface.
 
-### 🏫 Preloaded College Policy Manual
+###  Preloaded College Policy Manual
 The application includes the **ECR College Institutional Policy Manual (28 Pages)**.
 
 It is automatically indexed into 31 passages with page tracking.
@@ -168,7 +167,7 @@ Topics include:
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Component | Technology |
 |---|---|
@@ -184,7 +183,7 @@ Topics include:
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 DocuAsk/
@@ -211,7 +210,7 @@ DocuAsk/
 
 ---
 
-## ⚙️ Prerequisites
+##  Prerequisites
 
 Install the following before running the project:
 
@@ -223,7 +222,7 @@ Install the following before running the project:
 
 ---
 
-## 🚀 Installation and Setup
+##  Installation and Setup
 
 ### 1. Clone the Repository
 
@@ -375,7 +374,7 @@ http://localhost:5173
 
 ---
 
-## 🧪 Running Tests
+##  Running Tests
 
 The project includes automated Django tests for important application requirements.
 
@@ -397,7 +396,7 @@ Test coverage includes:
 
 ---
 
-## 📡 REST API Reference
+##  REST API Reference
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -423,7 +422,7 @@ The documented test coverage includes:
 
 ---
 
-## 🔐 Security Considerations
+##  Security Considerations
 
 - Keep API keys and credentials in environment variables.
 - Never commit `.env` files containing real secrets.
@@ -438,7 +437,7 @@ The documented test coverage includes:
 
 ---
 
-## 🎯 Project Objective
+##  Project Objective
 
 The primary objective of DocuAsk is to make document-based information retrieval easier, faster, and more reliable through AI.
 
@@ -446,7 +445,7 @@ Instead of manually searching lengthy documents, users can simply ask questions 
 
 ---
 
-## 👨‍💻 Project Information
+##  Project Information
 
 **Project Name:** DocuAsk
 
@@ -464,7 +463,7 @@ Instead of manually searching lengthy documents, users can simply ask questions 
 
 ---
 
-## 📜 License
+##  License
 
 Choose and add an appropriate open-source license before distributing this project. Until then, no license is granted by this README.
 
